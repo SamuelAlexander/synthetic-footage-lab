@@ -1,0 +1,3 @@
+{"event": "line_cross", "scene": "doorway", "t": 1.92, "line": "door", "track": 1, "direction": "in", "ins": 1, "outs": 0, "inside": 1, "source": "clip.mp4", "frame": 45}
+{"event": "line_cross", "scene": "doorway", "t": 2.96, "line": "door", "track": 2, "direction": "in", "ins": 2, "outs": 0, "inside": 2, "source": "clip.mp4", "frame": 70}
+{"event": "tailgate", "scene": "doorway", "t": 2.96, "line": "door", "tracks": [1, 2], "gap_s": 1.04, "source": "clip.mp4", "frame": 70}

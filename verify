@@ -1,0 +1,17 @@
+#!/bin/bash
+# ./verify: every script starts, the spend guards hold, and the example's dry run gives the price in the README, and the gate's box files give the numbers in the README. Sends nothing, costs nothing.
+# ./verify --blender also draws a frame of each example scene.
+set -euo pipefail
+cd "$(dirname "$0")"; T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
+for s in layout.sh tidy.sh side_by_side.sh; do scripts/$s --help > /dev/null; done
+for s in repaint.py layout.py; do python3 scripts/$s --help > /dev/null; done
+for s in layout_pack.py check_clip.py; do uv run --quiet scripts/$s --help > /dev/null; done
+echo "all scripts start"
+python3 scripts/repaint.py --selftest | tail -1
+ffmpeg -v error -f lavfi -i color=gray:s=1280x720:r=24:d=5 "$T/ref.mp4"; touch "$T/a.png"
+python3 scripts/repaint.py take "$T/x.mp4" examples/counter-prompt.txt "$T/ref.mp4" 5 "$T/a.png" "$T/a.png" --log "$T/s.tsv" --limit 3 | tee "$T/log"
+grep -q ': \$1.00;' "$T/log"; [ ! -e "$T/x.mp4" ]
+python3 results/gate/score_heads.py results/gate/truth.json results/gate/layout-heads.jsonl results/gate/clip-heads.jsonl | tee "$T/heads.txt"
+grep -q '184 of 200' "$T/heads.txt"; grep -q ' 200 of 200' "$T/heads.txt"; grep -q 'at 3.46 s' "$T/heads.txt"
+if [ "${1:-}" = --blender ]; then for s in counter waiting_hall gate; do scripts/layout.sh examples/$s.py "$T/$s" --still 2.9 | tail -1; done; fi
+echo "verify: OK"

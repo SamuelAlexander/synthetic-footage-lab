@@ -1,0 +1,40 @@
+$ uv run scripts/check_clip.py out/counter out/counter/ref.mp4 --boxes layout-boxes-from-0.5.jsonl --every 1
+ref.mp4: 120 frames at 24 fps = 5.00 s (layout 5.00 s)
+  background shift, median of 146 points: worst 0.10 px, end 0.09 px
+  look at out/counter/ref_sheet.jpg
+  clerk      found in 108 of 108 frames
+  customer   found in 54 of 108 frames
+  boxes that match nobody: in 0 of 108 frames
+$ uv run parcel_time.py out/counter/ref.mp4      (last two lines)
+within 1 px of its place at 3.0 s from 2.79 s on (to 3.29 s)
+from 3.50 s to the end it moves 0 px at most, in whole pixels
+$ uv run scripts/check_clip.py out/counter out/counter/clip.mp4 --boxes clip-boxes-from-0.5.jsonl --every 1
+clip.mp4: 120 frames at 24 fps = 5.00 s (layout 5.00 s)
+  background shift, median of 200 points: worst 0.37 px, end 0.35 px
+  look at out/counter/clip_sheet.jpg
+  clerk      found in 108 of 108 frames
+  customer   found in 108 of 108 frames
+  boxes that match nobody: in 0 of 108 frames
+$ uv run parcel_time.py out/counter/clip.mp4      (last two lines)
+within 1 px of its place at 3.0 s from 2.92 s on (to 3.29 s)
+from 3.50 s to the end it moves 0 px at most, in whole pixels
+
+# The two files that end in "-from-0.5" are the box files of this folder without the first 0.5 s, so without their first 12 lines:
+#   tail -n +13 clip-boxes.jsonl > clip-boxes-from-0.5.jsonl
+# With all 120 frames, 27 Dec 2026:
+$ uv run scripts/check_clip.py out/counter out/counter/ref.mp4 --boxes results/counter/layout-boxes.jsonl --every 1      (the lines about people)
+  clerk      found in 120 of 120 frames
+  customer   found in 54 of 120 frames
+$ uv run scripts/check_clip.py out/counter out/counter/clip.mp4 --boxes results/counter/clip-boxes.jsonl --every 1      (the lines about people)
+  clerk      found in 120 of 120 frames
+  customer   found in 117 of 120 frames
+
+# Does fine detail fade toward the end, as the blind reader says? The painted clip, then the plain layout for comparison.
+$ uv run results/counter/sharpness.py out/counter/clip.mp4
+the clerk's face and hair, x 765 to 830, y 118 to 195: mean of each second 189 179 169 160 176; lowest second -15%, last second -7% against the first
+wood, front of the counter, x 700 to 920, y 420 to 600: mean of each second 27 27 25 26 27; lowest second -6%, last second +2% against the first
+wood, top of the counter, x 850 to 960, y 370 to 420: mean of each second 26 27 28 28 28; lowest second +0%, last second +8% against the first
+$ uv run results/counter/sharpness.py out/counter/ref.mp4
+the clerk's face and hair, x 765 to 830, y 118 to 195: mean of each second 382 388 376 372 378; lowest second -3%, last second -1% against the first
+wood, front of the counter, x 700 to 920, y 420 to 600: mean of each second 25 25 25 27 27; lowest second -1%, last second +8% against the first
+wood, top of the counter, x 850 to 960, y 370 to 420: mean of each second 11 11 11 11 11; lowest second -0%, last second +1% against the first

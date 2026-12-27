@@ -1,0 +1,7 @@
+mark	what I wanted, written before the purchase	result	what came out	judge
+1	the app on the IQ-9075 counts exactly 2 in and 0 out	pass	2 in, 0 out	the app: events-clip.jsonl
+2	a single alert, on the second person, at frame 63 to 77 (on the layout it came at frame 70)	pass	a single alert, at frame 70	the app: events-clip.jsonl for the painted clip, events-layout.jsonl for the plain layout
+3	the app's boxes overlap the layout's at IoU 0.5 or more in at least 95% of the frames that count	pass	207 of 207; the plain layout reached 199	the app's boxes, scored on 25 December. check.log has a second detector on every frame
+4	the same two people from start to end, nobody else, no extra limb, nobody walks through the wall or the door	pass	also seen: the open door gets darker, and the woman's front shoe looks detached at the lower edge for about 0.2 s	an AI agent that saw only the clip (90% to 93% certain), and me on every frame; both had to agree
+5	the still background moves 3 px or less	pass	0.74 px at worst on 8 points; 0.88 px in a second count on 107 points	check_clip.py, output in check.log
+all		5 of 5 pass	25 December 2026, first and only take, $1.02 with two person sheets	

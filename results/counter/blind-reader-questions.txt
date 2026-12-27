@@ -1,0 +1,10 @@
+The attached pictures f01 to f10 are all 120 frames of a 5 second clip at 24 frames a second, 12 frames to a picture, left to right, then top to bottom (frame 0 is the first of f01, frame 12 the first of f02, and so on; seconds = frame / 24). Use only these pictures.
+Answer each question with what you see, then say how certain you are in percent:
+1. How many different people appear in the whole clip? Describe each one: hair, clothes, shoes.
+2. Does anybody's hair, face or clothing change during the clip? Is anybody replaced?
+3. Look along all four edges and at every hand, arm, leg and foot: is there any extra, missing, merged or detached body part, or a part of another person?
+4. Is there any readable word, number, logo or time stamp? Quote it.
+5. At what second does the object that is carried come to rest? Does it move afterwards?
+6. Name everything that looks wrong or that gives away how the clip was made.
+
+(Left out here: a line that told the agent not to change files, buy or contact anything.)

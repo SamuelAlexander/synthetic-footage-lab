@@ -1,0 +1,11 @@
+# The door clip again, 27 Dec 2026, with the same stock detector (YOLOX-S, results/counter/people_boxes.py). First the plain layout, then the painted clip.
+layout.mp4: 120 frames at 24 fps = 5.00 s (layout 5.00 s)
+  background shift, median of 14 points: worst 0.00 px, end 0.00 px
+  leader     found in 116 of 120 frames
+  follower   found in 119 of 120 frames
+  boxes that match nobody: in 1 of 120 frames
+clip.mp4: 121 frames at 24 fps = 5.04 s (layout 5.00 s)
+  background shift, median of 8 points: worst 0.74 px, end 0.74 px
+  leader     found in 120 of 120 frames
+  follower   found in 120 of 120 frames
+  boxes that match nobody: in 0 of 120 frames

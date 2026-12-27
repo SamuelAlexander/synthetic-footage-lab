@@ -1,0 +1,23 @@
+question	clip	judge	answer	certain_percent	known_pictures_right	reason
+real or fake?	Blender glove, free, round 1	Codex (GPT-6.3 Astra)	fake	98	5 of 5	Metallic surfaces have unnaturally uniform, pristine reflections.
+real or fake?	Blender glove, free, round 1	Gemini 4 Neon	fake	97	5 of 5	Rigid 3D-mesh sleeve and uncreased procedural knit glove texture.
+real or fake?	Blender glove, free, round 2	Codex (GPT-6.3 Astra)	fake	97	5 of 5	Glove texture stays unnaturally uniform across finger bends
+real or fake?	Blender glove, free, round 2	Gemini 4 Neon	fake	95	5 of 5	Procedural metal grunge, smooth polygonal sleeve, and sterile CAD tray.
+real or fake?	Blender glove, free, round 3	Codex (GPT-6.3 Astra)	fake	91	5 of 5	Suspiciously pristine metal surfaces with uniform gear-edge shading.
+real or fake?	Blender glove, free, round 3	Gemini 4 Neon	fake	82	5 of 5	Unnaturally splayed waxy glove over spotless, textureless CG-like tabletop.
+real or fake?	Blender glove, free, round 4	Codex (GPT-6.3 Astra)	fake	94	5 of 5	Glove fabric remains unnaturally smooth over bent knuckles.
+real or fake?	Blender glove, free, round 4	Gemini 4 Neon	fake	80	5 of 5	Overly clean noiseless studio look and inconsistent glove knit texture.
+real or fake?	"Gearbox, first try", painted, $1.00	Codex (GPT-6.3 Astra)	not asked			
+real or fake?	"Gearbox, first try", painted, $1.00	Gemini 4 Neon	fake	92	5 of 5	Untouched left gears gradually morph silver hubs into brass bushings.
+same person in both takes?	Casino table with sheets, dealer	Codex (GPT-6.3 Astra)	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 3	Codex (GPT-6.3 Astra)	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 1	Codex (GPT-6.3 Astra)	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 2	Codex (GPT-6.3 Astra)	same		8 of 8	
+same person in both takes?	Casino table with sheets, dealer	Gemini 4 Neon	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 3	Gemini 4 Neon	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 1	Gemini 4 Neon	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 2	Gemini 4 Neon	same		8 of 8	
+same person in both takes?	Casino table with sheets, dealer	Claude	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 3	Claude	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 1	Claude	same		8 of 8	
+same person in both takes?	Casino table with sheets, player 2	Claude	same		8 of 8	

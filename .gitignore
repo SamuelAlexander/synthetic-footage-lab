@@ -1,0 +1,13 @@
+# internal working files
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+.claude/
+# outputs and caches
+out/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

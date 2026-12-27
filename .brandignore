@@ -1,0 +1,7 @@
+# My picture checker looks for old brand colors. It is wrong about these pictures, so this file tells it to skip them. Nothing here matters for using the repo.
+# The figures in the plain layouts wear loud colors on purpose, so that the prompt can say who is who. The blue is a figure's sweater, no brand color.
+images/example.gif  rule:v1-blue  # the clerk's blue sweater in the plain layout
+images/examples.jpg  rule:v1-blue  # the blue figures in the plain layouts
+images/counter.gif  rule:v1-blue  # the clerk's blue sweater in the plain layout
+images/tap.gif  rule:v1-blue  # a figure's blue sweater and the ticket readers in the plain layout
+images/chips.gif  rule:state-fill  # the alert headline of the card table app, as in its own guide

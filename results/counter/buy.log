@@ -1,0 +1,15 @@
+# 27 Dec 2026, the paid run: fresh clone (commit 1d1c676 of my private working copy), key in RUNWAYML_API_SECRET, limit $1.02. The long prompts are left out.
+$ python3 scripts/repaint.py sheet clerk out/clerk.png examples/counter-cast.txt --log out/spend.tsv --limit 1.02 --buy
+sheet clerk: $0.01; $0.00 of $1.02 spent so far
+task a7a659ae-230d-4c8e-8e3e-06f4a1a6949c $0.01
+wrote out/clerk.png, $0.01; $0.01 of $1.02 spent
+$ python3 scripts/repaint.py sheet customer out/customer.png examples/counter-cast.txt --log out/spend.tsv --limit 1.02 --buy
+sheet customer: $0.01; $0.01 of $1.02 spent so far
+task bcda6bd9-a612-4c0c-9984-d7839c35bedf $0.01
+wrote out/customer.png, $0.01; $0.02 of $1.02 spent
+$ python3 scripts/repaint.py take out/counter/take1.mp4 examples/counter-prompt.txt out/counter/ref.mp4 5 out/clerk.png out/customer.png --log out/spend.tsv --limit 1.02 --buy
+5 s at 720p, 2 pictures, prompt of 2372 characters: $1.00; $0.02 of $1.02 spent so far
+task ea30f5c4-149b-4b1e-8f51-56459ff4116f $1.00
+wrote out/counter/take1.mp4, $1.00; $1.02 of $1.02 spent
+exit 0
+# Credits taken from the Runway balance between the start and the end of the run (GET /v1/organization): 102 credits = $1.02

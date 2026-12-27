@@ -1,0 +1,55 @@
+id	claim	kind	source	match	how
+len5	5 seconds	config	examples/counter.py	DUR = 5.0	length of the example
+muse	0.40	measured	results/takes.csv	Muse Video 2 720p,0.40	cheapest take; also 5 s times 8 credits on the price page
+gap	0.6 m	measured	results/gate/check.log	0.61 m apart	heads, at the moment the second person passes the line; results/gate/score_heads.py
+line	3.46 s	measured	results/gate/check.log	at 3.46 s	the second person passes the line; set in examples/gate.py
+camh	3.2 m	config	examples/gate.py	Camera 3.2 m up	-
+down	2.9 s	config	examples/counter.py	DOWN, LET_GO = 2.9, 3.1	-
+letgo	3.1 s	config	examples/counter.py	DOWN, LET_GO = 2.9, 3.1	-
+n120	120 frames	measured	results/counter/layout.log	120 frames	scripts/layout.sh examples/counter.py out/counter
+render	3.5 minutes	derived	-	-	3m34.3s in results/counter/layout.log, rounded
+g184	184 of 200	measured	results/gate/check.log	184 of 200 heads	the 8-bit head model on the layout
+sheet	0.01	measured	results/counter/buy.log	sheet clerk: $0.01	also Runway's price page, 27 Dec 2026
+fast	2 minutes	derived	-	-	138 s in results/takes.csv
+slow	11 minutes	derived	-	-	650 s in results/takes.csv
+t5m	5 minutes	derived	-	-	321 s in results/counter/spend.tsv is 5 min 21 s
+t21s	21 seconds	derived	-	-	the same
+land	2.92 s	measured	results/counter/check.log	from 2.92 s on	results/counter/parcel_time.py
+bg	0.37 pixels	measured	results/counter/check.log	worst 0.37 px	scripts/check_clip.py
+bggate	0.56 pixels	measured	results/gate/check.log	worst 0.56 px	scripts/check_clip.py on the gate clip
+iou	0.5	config	scripts/check_clip.py	IoU 0.5 or more	-
+p95	95%	config	results/counter/marks.md	at least 95%	my own rule
+m66	6 of 6	measured	results/gate/marks.tsv	6 of 6 pass	the counter: results/counter/marks.md; the sleepy driver: the marks.md of dragonwing-driver-monitoring
+g200	200 of 200	measured	results/gate/check.log	200 of 200 heads	the board's boxes on the painted clip
+len8	8 s	config	examples/gate.py	DUR = 8.0	length of the gate clip
+m55	5 of 5	measured	results/door/marks.tsv	5 of 5 pass	five marks written before the take, scored on 25 Dec 2026
+g40	40 of 40	external	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/main/results/claims.tsv	40 of 40	-
+g11	11 of 11	external	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/main/results/claims.tsv	11 of 11	-
+p108	108 of 108	measured	results/counter/check.log	108 of 108	YOLOX-S, frames from 0.5 s on
+len6	6 s	external	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/main/results/paint/marks.md	6 s	length of both driver clips; the card and forklift clips are as long, results/clips.csv
+shut	2.2 s	external	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/main/results/paint/marks.md	2.2 s	the lids in the layout
+open	4.9 s	external	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/main/scripts/paint/sleepy.py	-	the lids in the layout
+bob	5.78 pixels	external	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/main/results/paint/marks.md	5.78 px	-
+c232	232 of 232	measured	results/readings.csv	232 of 232	-
+len10	10 s	measured	results/clips.csv	Casino table,10	also the longest clip so far
+len4	4 s	measured	results/clips.csv	Casino table with sheets,4	-
+late	0.3 s	measured	results/readings.csv	0.29 s late	0.29 to 0.33 s
+len3	3 s	measured	results/clips.csv	"Forklift, four cameras",3	-
+n21	21 takes	derived	-	-	the rows of results/takes.csv; the takes column of results/clips.csv sums to the same
+d120	120 of 120	measured	results/door/check.log	120 of 120	YOLOX-S on the painted door clip
+still	1.6 pixels	measured	results/readings.csv	1.55	the worst of the clips but the phone clip
+l033	0.33 s	measured	results/readings.csv	0.33 s late	-
+l002	0.02 s	derived	-	-	2.92 s in results/counter/check.log against 2.9 s in examples/counter.py
+e01	0.1	derived	-	-	results/readings.csv: phones 0.12 to 0.21 s early
+e02	0.2 seconds	derived	-	-	the same
+d235	235 of 240	derived	-	-	116 and 119 of 120 in results/door/check.log
+d240	240 of 240	derived	-	-	120 and 120 of 120 in results/door/check.log
+c54	54 of 108	measured	results/counter/check.log	54 of 108	YOLOX-S on the plain layout, frames from 0.5 s on
+gear	150 pixels	measured	results/readings.csv	150	-
+max45	45 s	external	https://docs.dev.runwayml.com/api/	-	HappyWan takes 2 to 45 s; the price page's calculator has the same limits, 27 Dec 2026
+p480	0.50	external	https://docs.dev.runwayml.com/guides/pricing/	-	5 s times 5 plus 5 credits
+half	0.5 s	config	results/counter/marks.md	counts from 0.5 s	the counter is scored from here on
+soft	15%	measured	results/counter/check.log	lowest second -15%	results/counter/sharpness.py, the clerk's face
+red10	10%	derived	-	-	0.10, the lowest of four medians in results/readings.csv
+red41	41%	derived	-	-	0.41, the highest of the four
+sheets2	0.02	measured	results/counter/buy.log	$0.02 of $1.02 spent	the two person sheets

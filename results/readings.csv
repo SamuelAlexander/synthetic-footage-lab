@@ -1,0 +1,26 @@
+clip,what,layout,clip_value,unit,read_by
+Ticket gates,phone on the reader: green,0.29,0.17,s,by eye frame by frame
+Ticket gates,phone on the reader: yellow,2.22,2.04,s,by eye frame by frame
+Ticket gates,phone on the reader: red,4.38,4.21,s,by eye frame by frame
+Ticket gates,phone on the reader: purple,5.04,4.83,s,by eye frame by frame
+"Gearbox, first try",gear seated on its pin,3.62,3.54,s,by eye; 0.08 s early
+Card table from the side,chip on the stack,3.4,3.42,s,by eye on every second frame; 0.02 s late
+"Casino table, take 1",chips clear of the hand,6.17,6.46,s,Codex on 27 numbered frames; 0.29 s late
+"Casino table, take 1",chips clear of the hand,6.17,6.46,s,Gemini on 27 numbered frames; 0.29 s late
+"Casino table, take 2",chips clear of the hand,6.17,6.50,s,Codex on 27 numbered frames; 0.33 s late
+"Casino table, take 2",chips clear of the hand,6.17,6.46,s,Gemini on 27 numbered frames; 0.29 s late
+"Casino table with sheets, take 1",chips clear of the hand,6.17,6.50,s,Codex on 27 numbered frames; 0.33 s late
+"Casino table with sheets, take 1",chips clear of the hand,6.17,6.46,s,Gemini on 27 numbered frames; 0.29 s late
+"Casino table with sheets, take 2",chips clear of the hand,6.17,6.46,s,Codex on 27 numbered frames; 0.29 s late
+"Casino table with sheets, take 2",chips clear of the hand,6.17,6.46,s,Gemini on 27 numbered frames; 0.29 s late
+"Casino table, take 1",red of the carried chips still showing: median of 27 frames,1.00,0.25,share of the layout's red area,red pixels round the chips from 4.9 to 6.0 s; measured again on 27 Dec 2026
+"Casino table, take 2",red of the carried chips still showing: median of 27 frames,1.00,0.41,share of the layout's red area,red pixels round the chips from 4.9 to 6.0 s; measured again on 27 Dec 2026
+"Casino table with sheets, take 1",red of the carried chips still showing: median of 27 frames,1.00,0.10,share of the layout's red area,red pixels round the chips from 4.9 to 6.0 s; measured again on 27 Dec 2026
+"Casino table with sheets, take 2",red of the carried chips still showing: median of 27 frames,1.00,0.15,share of the layout's red area,red pixels round the chips from 4.9 to 6.0 s; measured again on 27 Dec 2026
+Card table from the side,stacks the app reads right,,232 of 232,stacks,the app's report on frames 0 to 66 and 96 to 144
+Card table from above,background shift,,0.29,pixels,tracked points
+Forklift again,background shift,,0.41,pixels,tracked points
+"Gearbox, cover too early",background shift,,1.55,pixels,tracked points; the worst of the clips up to 26 December but for the phone clip
+"Gearbox, gear fitted",background shift,,0.72,pixels,tracked points
+Office door,background shift,,0.74,pixels,check_clip.py
+"Gearbox, first try",width of the held gear,,150,pixels,measured on the layout at 1280 pixels of picture width

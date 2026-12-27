@@ -1,0 +1,16 @@
+date,clip,seconds,resolution,takes,usd,sheets,all_marks_passed,used_in_a_guide,note
+2026-12-24,First experiments: casino and factory,5 to 10,480p and 720p,4,2.50,no,no,no,"three on Muse Video 2, one on HappyWan 480p; people drifted from their boxes on Muse"
+2026-12-24,Card table from above,6,720p,1,1.20,no,no,yes,extra hand from about 0.6 to 0.95 s
+2026-12-24,Card table from the side,6,720p,1,1.20,no,no,yes,232 of 232 stacks read right by the app; 1 of 4 blind readers miscounted
+2026-12-24,Casino table,10,720p,2,4.00,no,no,no,a stranger's foot at the top edge in both takes
+2026-12-24,"Forklift, four cameras",3,1080p,1,1.20,no,no,a still,the driver differs between two views
+2026-12-24,Casino table with sheets,4,720p,2,1.64,four,no,no,same four people in both takes; chips hidden in the hand; released 0.29 to 0.33 s late
+2026-12-25,"Forklift again, four cameras",6,1080p,1,2.42,two,no,no,the truck differs between the front and the side views
+2026-12-25,"Gearbox, first try",5,720p,1,1.00,no,open,yes,not fully scored
+2026-12-25,Office door,5,720p,1,1.02,two,yes,yes,2 in; 0 out; a single alert at frame 70
+2026-12-25,"Gearbox, cover too early",5,720p,1,1.00,no,yes,yes,missing in 40 of 40 checks
+2026-12-25,"Gearbox, gear fitted",5,720p,1,1.00,no,yes,yes,done in 11 of 11 checks after the fit
+2026-12-26,Ticket gates,8,720p,1,1.65,five,yes,yes,200 of 200 heads; a single alert
+2026-12-26,Driver falls asleep,6,720p,1,1.21,one,yes,yes,a single microsleep alert 1.54 s after the lids shut
+2026-12-26,Driver looks at a phone,6,720p,2,2.41,one,no,yes,take 1 passed its marks but he looked past the phone; take 2 bobs by 5.78 px where 3 was allowed
+2026-12-27,Parcel on a counter,5,720p,1,1.02,two,yes,this guide,the example of this repo; parcel down at 2.92 s instead of 2.9

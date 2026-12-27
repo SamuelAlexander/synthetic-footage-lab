@@ -1,0 +1,8 @@
+mark	what I wanted, written before the purchase	result	what came out	judge
+M1	the app on the IQ-9075 gives the staged result: five people, a single alert, on lane 2	pass	1 ticket and 1 person; 1 ticket and 2 people, the only alert; 2 tickets and 2 people	the app; its log is in the gate's own repo: https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/main/results/paint/take1/scored.log
+M2	the alert comes within 1.5 s after the second person's head passes the line	pass	the head is counted at 3.33 s, the alert comes at 3.75 s	the app's own times: https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/main/results/paint/take1/trace.json
+M3	the app finds at least 85% of the heads where the layout has them	pass	200 of 200; on the plain layout it was 184 of 200	score_heads.py, output in check.log
+M4	the same five people all the way through, nobody else, no extra limb, nobody walks through a closed flap, no readable word or brand	pass	also seen: the reflections on the floor fade in and out, and the lights do not react to a tap	an AI agent that saw only the clip (about 90% certain), and me on every frame; both had to agree
+M5	the still background moves 3 px or less	pass	0.56 px at worst	check_clip.py, output in check.log
+M6	four phones are seen on a reader, each within 0.4 s of the layout, and the fifth person's is not	pass	0.12 to 0.21 s early, see ../readings.csv; the fifth person touches no reader	by eye, frame by frame
+all		6 of 6 pass	26 December 2026, first and only take, $1.65 with five person sheets	

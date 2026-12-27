@@ -1,0 +1,14 @@
+Real security camera footage from one fixed camera high in the corner of a small parcel shop, looking down at the counter. One continuous take, locked-off static camera, no cuts, no zoom, no pan, no camera shake. Video 1 is a plain layout of the same shot: follow it exactly for the camera angle, the room, the counter, where the two people are, how they move and when. If this text and Video 1 disagree, Video 1 wins.
+
+Turn each plain figure in Video 1 into the real person shown in that person's own reference picture, the same size and in the same place as the figure. Each reference picture shows one made-up person three times: the face, the whole body from the front, the whole body from the back. Copy that person's face, hair, age, build and clothes exactly. Do not copy the grey background, the standing pose or the page. Exactly TWO people:
+- BLUE figure, standing behind the counter: the man in Image 1, short grey hair and beard, plain dark blue shirt.
+- YELLOW figure, walking up to the counter: the woman in Image 2, long straight dark brown hair, mustard yellow sweater, dark olive trousers, white shoes.
+Real skin, hands with five fingers, real clothes with folds. They stay the same two people, in the same clothes, from the first frame to the last.
+
+The place: a long plain brown wooden counter with an empty top, a light grey floor, a plain grey-blue wall at the left and a plain beige wall behind the clerk. The parcel is a plain brown cardboard box, closed with clear tape, with nothing printed on it.
+
+Timing, as in Video 1: the woman comes in from the left edge with the parcel in both hands and is at the counter by 2.2 seconds. At 2.9 seconds the parcel stands on the counter in front of the clerk. She lets go at 3.1 seconds, and by 4.1 seconds her arms hang at her sides. The parcel stays where it is until the end. The clerk stands still behind the counter with both hands on it.
+
+What fills the edges of the picture: only the two plain walls, the light grey floor and the counter. After the woman has walked in, nobody and nothing else is at any edge: no other person, no hand, no foot, no shadow of anyone else.
+
+Even, soft white ceiling light, soft shadows, slight sensor noise and mild compression like a security camera. Photorealistic, not a cartoon, not 3D animation, no mannequins, no readable text, no logos, no time stamp, no overlay.

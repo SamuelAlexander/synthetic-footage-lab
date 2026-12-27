@@ -1,0 +1,14 @@
+# The free part, 27 Dec 2026, on a MacBook Pro M1 Pro that was busy with other jobs
+$ scripts/layout.sh examples/counter.py out/counter --still 2.9      (empty hand cache)
+DONE counter 1 frames 64.6 s
+real 1m6.1s
+$ the same again      (hands kept from before)
+DONE counter 1 frames 3.0 s
+real 0m5.3s
+$ scripts/layout.sh examples/counter.py out/counter
+DONE counter 120 frames 181.7 s
+counter: 120 frames, 5.00 s, 2 people
+  parcel     seen 120/120 frames, height 85 to 184 px, width 86 to 178 px
+  clerk      seen 120/120 frames, height 222 to 223 px, width 159 to 176 px
+  customer   seen 120/120 frames, height 42 to 500 px, width 64 to 290 px
+real 3m34.3s

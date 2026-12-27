@@ -1,0 +1,12 @@
+# The gate clip again, 27 Dec 2026.
+# truth.json: from the layout this clip was painted over (examples/gate.py).
+# layout-heads.jsonl: the gate app's 8-bit head model on the plain layout, run again on a Mac today.
+# clip-heads.jsonl: the same model on the painted clip, on the IQ-9075, 26 Dec 2026; a copy of results/paint/take1/scored/heads.jsonl in dragonwing-fare-gate.
+$ python3 score_heads.py truth.json layout-heads.jsonl clip-heads.jsonl
+blue, the second person on the ticket, passes the gate line at 3.46 s; at that moment the two heads are 0.61 m apart
+layout-heads.jsonl: 184 of 200 heads found; green 40 of 40, yellow 36 of 40, blue 28 of 40, red 39 of 39, purple 41 of 41
+clip-heads.jsonl: 200 of 200 heads found; green 40 of 40, yellow 40 of 40, blue 40 of 40, red 39 of 39, purple 41 of 41
+$ uv run scripts/check_clip.py out/gate out/gate/take1.mp4
+take1.mp4: 193 frames at 24 fps = 8.04 s (layout 8.00 s)
+  background shift, median of 200 points: worst 0.56 px, end 0.55 px
+  look at out/gate/take1_sheet.jpg
