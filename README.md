@@ -65,6 +65,8 @@ way = Walk([(0, 2.2, V((.3, -3.1, 0)), V((.3, -.72, 0)))])      # from 0 to 2.2 
 camera((2.7, -3.0, 2.5), (.05, -.35, .95), 27)                  # position, target, lens in mm
 ```
 
+A scene also needs `step(t)`, which poses everybody at time t. `events` holds the times that matter, and `DUR` sets the length in seconds. `python3 scripts/layout.py --help` lists the helpers. Copy `examples/counter.py` to start.
+
 Look at a single frame first, then render all of it:
 
 ```bash
@@ -144,7 +146,13 @@ python3 scripts/repaint.py take out/counter/take1.mp4 examples/counter-prompt.tx
 nothing sent; add --buy to pay for it
 ```
 
-Before you buy, write down three to six things the clip must show, and don't change them afterward. It's very easy to like a clip that doesn't do its job. Then run the same command with `--buy` at the end. HappyWan took 2 to 11 minutes for each of mine.
+Before you buy, write down three to six things the clip must show, and don't change them afterward. It's very easy to like a clip that doesn't do its job. Then run the same command with `--buy` at the end. HappyWan took 2 to 11 minutes for each of mine. The layout must be 2 to 45 whole seconds long.
+
+If the script stops after printing `task ...`, the job is paid. Don't buy it again, fetch it with the id from that line:
+
+```bash
+python3 scripts/repaint.py fetch TASK out/counter/take1.mp4 --log out/spend.tsv
+```
 
 On 27 December 2026 I ran the steps on this page from a fresh clone, with `--buy`: the clerk, the customer and the take. It cost $1.02, as the dry runs said. The take came back after 5 minutes and 21 seconds:
 
@@ -166,6 +174,8 @@ uv run scripts/check_clip.py out/counter out/counter/clip.mp4
 ```
 
 The check prints how far the still background moves (for the gate clip 0.56 pixels at worst, and I accept up to 3) and writes `clip_sheet.jpg`, a page with a frame every quarter of a second. Read it from the edges inward: extra feet or hands, things that change, the time of your event.
+
+If a mark fails, change the prompt or the layout and buy again under a new name, like `take2.mp4`.
 
 ![Six moments of the door clip in a grid, each with its time and thin yellow boxes round the two people](images/check-sheet.jpg)
 
@@ -342,7 +352,7 @@ New results go into the tables above.
 | `results/counter/`, `gate/`, `door/` | the marks and logs of these three takes, with the scripts that measured them |
 | `results/claims.tsv` | where the numbers on this page come from |
 
-All of it is tested in this version, `--buy` with a single purchase: two sheets and a take on 27 December 2026. Start with a sheet for $0.01 anyway.
+All of it is tested, `--buy` with a single purchase: two sheets and a take on 27 December 2026. I've changed how `repaint.py` sends and collects a job since then, and tested that and `fetch` only against a stand-in for Runway. So start with a sheet for $0.01.
 
 ## Credits and license
 

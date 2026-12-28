@@ -251,6 +251,7 @@ if "step" not in globals() or not sc.camera: sys.exit(f"{SCENE.name}: a scene ne
 if len(ids) > 19: sys.exit("at most 18 named figures and props")
 bad = [e for e in events if not {"name", "t"} <= set(e) or not 0 <= e["t"] < DUR]
 if bad: sys.exit(f"events need a name and a t inside the clip: {bad}")
+if "still" in opt and not 0 <= opt["still"] < DUR: sys.exit(f"--still needs a time from 0 to before the scene's end at {DUR:g} s, not {opt['still']:g}")
 sc.render.resolution_x, sc.render.resolution_y, sc.render.fps = W, H, FPS
 sc.world = bpy.data.worlds.new("w"); sc.world.use_nodes = True; bg = sc.world.node_tree.nodes.get("Background") or sc.world.node_tree.nodes.new("ShaderNodeBackground")
 bg.inputs[0].default_value = (.8, .85, .9, 1); bg.inputs[1].default_value = .35
@@ -258,7 +259,7 @@ eng = [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties["engine"
 EE = "BLENDER_EEVEE" if "BLENDER_EEVEE" in eng else "BLENDER_EEVEE_NEXT"
 for o in [o for o in bpy.data.objects if o.type == "MESH"]:
     i = ids.get(o.get("owner", ""), 0); o.color = (i / 20, i / 20, i / 20, 1)
-frames = [round(opt["still"] * FPS)] if "still" in opt else range(round(opt.get("t0", 0) * FPS), round(opt.get("t1", DUR) * FPS))
+frames = [min(round(opt["still"] * FPS), round(DUR * FPS) - 1)] if "still" in opt else range(round(opt.get("t0", 0) * FPS), round(opt.get("t1", DUR) * FPS))
 for sub in ("rgb", "mask"): (OUT / sub).mkdir(parents=True, exist_ok=True)
 for f in range(round(DUR * FPS)):
     w = step(f / FPS) or {}; world.append(dict(f=f, t=round(f / FPS, 4), **w))
@@ -271,4 +272,5 @@ for f in range(round(DUR * FPS)):
 cam = sc.camera
 (OUT / "world.json").write_text(json.dumps(dict(scene=SCENE.stem, fps=FPS, size=[W, H], seconds=DUR, ids=ids, people=people, events=events, frames=world,
     camera=dict(matrix=[list(r) for r in cam.matrix_world], lens=cam.data.lens, sensor=cam.data.sensor_width))))
+if "still" in opt: print(f"STILL {frames[0]:04d}.png")         # layout.sh prints this name
 print("DONE", SCENE.stem, len(list(frames)), "frames", round(time.time() - T0, 1), "s")
