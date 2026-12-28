@@ -44,7 +44,7 @@ The words I use from here:
 ## Set up
 
 1. [Blender](https://www.blender.org/download/) 5.x. I use 5.2.5 on a Mac with an M1 Pro. Linux should work, but I haven't tried it.
-2. [uv](https://docs.astral.sh/uv/) and ffmpeg. The Python scripts bring their own packages.
+2. [uv](https://docs.astral.sh/uv/), [ffmpeg](https://ffmpeg.org/download.html) and Python 3.9 or newer. On a Mac with [Homebrew](https://brew.sh/): `brew install uv ffmpeg`. The Python scripts bring their own packages.
 3. For the paid step only: a key for [Runway's API](https://docs.dev.runwayml.com/guides/setup/) in `RUNWAYML_API_SECRET`. The smallest purchase is $10 (read 26 December 2026).
 
 ```bash
